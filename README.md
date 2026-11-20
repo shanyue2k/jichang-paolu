@@ -22,7 +22,7 @@
 | 机场 | 反馈时间 | 用户反馈的情况 | 原始反馈 |
 | --- | --- | --- | --- |
 | 星岛梦 | 2026-10 / 11 | 用户反馈教育网无法使用；11 月又有用户反馈新加坡节点只有几百 Kbps、客服不提供 Clash 订阅、退费没处理 | [#354](https://github.com/limbopro/Paolujichang/issues/354) · [#387](https://github.com/limbopro/Paolujichang/issues/387) |
-| 极连云（果冻云） | 2026-11 | 用户反馈 8 月起一直不可用，联系不上机场 | [#386](https://github.com/limbopro/Paolujichang/issues/386) |
+| 极连云 | 2026-11 | 用户反馈 8 月起一直不可用，联系不上机场 | [#386](https://github.com/limbopro/Paolujichang/issues/386) |
 | 泡泡Dog | 2026-11 | 用户反馈节点每天只有几分钟能用，客服说会修复但一直没修好 | [#384](https://github.com/limbopro/Paolujichang/issues/384) |
 | 传送门 | 2026-11 | 用户反馈付款后订单仍显示待支付 | [#383](https://github.com/limbopro/Paolujichang/issues/383) |
 | 次元云 | 2026-11 | 用户反馈 11 月初起除香港外的节点全部超时 | [#382](https://github.com/limbopro/Paolujichang/issues/382) |
