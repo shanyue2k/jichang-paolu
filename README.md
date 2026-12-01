@@ -1,6 +1,6 @@
 # 2026 机场跑路名单与替代推荐（持续更新）
 
-> 最近更新：2026-11-16 · 维护：[机场好 jichanghao.com](https://jichanghao.com/)
+> 最近更新：2026-12-01 · 维护：[机场好 jichanghao.com](https://jichanghao.com/)
 >
 > 你的机场突然连不上、官网打不开、客服失联？先看下面的名单，确认是不是已经有人报告过；再看[怎么判断是不是真的跑路](#怎么判断是不是真的跑路)。如果需要换一家，文末有[替代机场推荐](#替代机场推荐)和优惠码。
 >
@@ -23,7 +23,16 @@
 
 | 机场 | 反馈时间 | 用户反馈的情况 | 原始反馈 |
 | --- | --- | --- | --- |
-| 星岛梦 | 2026-10 / 11 | 用户反馈教育网无法使用；11 月又有用户反馈新加坡节点只有几百 Kbps、客服不提供 Clash 订阅、退费没处理 | [#354](https://github.com/limbopro/Paolujichang/issues/354) · [#387](https://github.com/limbopro/Paolujichang/issues/387) |
+| 魔法喵 | 2026-11 | 用户反馈 11 月 23 日前后起节点全部失效，官网和订阅地址一直挂「维护 2 天」，Telegram 频道打不开；11 月 30 日换新网址后部分恢复，但节点少、速度慢 | [#409](https://github.com/limbopro/Paolujichang/issues/409) · [#410](https://github.com/limbopro/Paolujichang/issues/410) |
+| 光速云 | 2026-11 | 1 位用户反馈 11 月 13 日买了年付，用了约十分钟后节点全部超时，到 11 月 25 日仍不可用，客服和工单只有无效回复 | [#404](https://github.com/limbopro/Paolujichang/issues/404) |
+| LiltPupu 千速喵 | 2026-11 | 用户反馈 11 月 22 日起官网登录异常、订阅超时，官网一直显示维护；有用户转述官方群称维护几天后恢复并补偿流量 | [#407](https://github.com/limbopro/Paolujichang/issues/407) |
+| naikocloud | 2026-11 | 用户反馈每天用超过约 1GB 就断线，机场否认有限制，要求退订没有结果 | [#405](https://github.com/limbopro/Paolujichang/issues/405) |
+| XFLTD 养鸡场 | 2026-09 / 11 | 用户反馈 9 月起不能导入订阅，工单一两个月没人回复，账号疑似被封 | [#399](https://github.com/limbopro/Paolujichang/issues/399) |
+| 红叶机场 | 2026-11 | 用户反馈已跑路、联系不上；另一位用户付款后发现节点全部超时 | [#397](https://github.com/limbopro/Paolujichang/issues/397) |
+| 安妮office（原 ANYLAND） | 2026-11 | 用户反馈 11 月 21–23 日节点全部失效、官网打不开，之后只恢复 9 个节点，工单和客服都没有回应 | [#396](https://github.com/limbopro/Paolujichang/issues/396) |
+| flyintpro | 2026-11 | 用户反馈 11 月 15 日起全部线路超时，机场只有部分回应 | [#391](https://github.com/limbopro/Paolujichang/issues/391) |
+| 一元机场 | 2026-11 | 用户反馈订阅返回空白、电报群解散，官网还能打开但没人处理 | [#390](https://github.com/limbopro/Paolujichang/issues/390) |
+| 星岛梦 | 2026-10 / 11 | 用户反馈教育网无法使用；11 月又有用户反馈新加坡节点只有几百 Kbps、客服不提供 Clash 订阅、退费没处理；11 月 17–19 日有用户反馈节点一直超时，客服不再回复 | [#354](https://github.com/limbopro/Paolujichang/issues/354) · [#387](https://github.com/limbopro/Paolujichang/issues/387) · [#392](https://github.com/limbopro/Paolujichang/issues/392) |
 | 极连云 | 2026-11 | 用户反馈 8 月起一直不可用，联系不上机场 | [#386](https://github.com/limbopro/Paolujichang/issues/386) |
 | 泡泡Dog | 2026-11 | 用户反馈节点每天只有几分钟能用，客服说会修复但一直没修好 | [#384](https://github.com/limbopro/Paolujichang/issues/384) |
 | 传送门 | 2026-11 | 用户反馈付款后订单仍显示待支付 | [#383](https://github.com/limbopro/Paolujichang/issues/383) |
@@ -31,7 +40,7 @@
 | 扬帆云 | 2026-11 | 用户反馈节点很不稳定，直连节点被换成中转 | [#381](https://github.com/limbopro/Paolujichang/issues/381) |
 | 飞猫云 | 2026-11 | 用户反馈充值后没到账、客服回复慢；留言里另有用户反馈节点用一会儿就断 | [#380](https://github.com/limbopro/Paolujichang/issues/380) |
 | ColaCloud 可乐云 | 2026-11 | 用户反馈连续多天全部节点超时、官网打不开（反馈者自己注明待核实） | [#379](https://github.com/limbopro/Paolujichang/issues/379) |
-| 速界 | 2026-11 | 用户反馈断线很频繁 | [#378](https://github.com/limbopro/Paolujichang/issues/378) |
+| 速界 | 2026-11 | 用户反馈断线很频繁；11 月又有用户反馈各地区节点疑似共用同一入口、频繁断联，11 月 23 日官网和工单都打不开 | [#378](https://github.com/limbopro/Paolujichang/issues/378) · [#393](https://github.com/limbopro/Paolujichang/issues/393) · [#401](https://github.com/limbopro/Paolujichang/issues/401) |
 | 龙猫云 | 2026-10 / 11 | 用户反馈无法登录 App 和官网；11 月初又有用户反馈全部节点离线 | [#353](https://github.com/limbopro/Paolujichang/issues/353) · [#377](https://github.com/limbopro/Paolujichang/issues/377) |
 | 狗狗加速 | 2026-11 | 用户反馈 10 月底起大量节点超时（反馈者注明待观察） | [#376](https://github.com/limbopro/Paolujichang/issues/376) |
 | 随便云 | 2026-11 | 用户反馈节点全部不可用、工单不回复，但官网仍可付款 | [#372](https://github.com/limbopro/Paolujichang/issues/372) |
