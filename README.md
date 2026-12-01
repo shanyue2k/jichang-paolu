@@ -120,8 +120,8 @@
 | # | 机场 | 优惠码 | 折扣 | 官网 |
 | --- | --- | --- | --- | --- |
 | 1 | **闪跃**（站长主推） | `shanyue` | 立减 20% | [官网注册](https://koolykh88.flashleapaff.com/#/?code=6kHcdCND) |
-| 2 | 微风网络 | `weifeng90` | 立减 10% | [官网注册](https://wep01.breezenetaff.com/#/?code=yPZP8ntR) |
-| 3 | 飞猫云 | `flycat888` | 立减 20% | [官网注册](https://flycat1.flycatvipaff.cc/#/?code=ARaIAyVa) |
+| 2 | 微风网络 ⚠️ [近期有反馈](#近期出问题的机场) | `weifeng90` | 立减 10% | [官网注册](https://wep01.breezenetaff.com/#/?code=yPZP8ntR) |
+| 3 | 飞猫云 ⚠️ [近期有反馈](#近期出问题的机场) | `flycat888` | 立减 20% | [官网注册](https://flycat1.flycatvipaff.cc/#/?code=ARaIAyVa) |
 | 4 | 暮光加速 | `mm88` | 立减 20% | [官网注册](https://varnexa.twilightaff.com/#?code=BXgQcrPp) |
 | 5 | 大佬云 | `dly88` | 立减 30% | [官网注册](https://a01vipaff.dalaoyunaff.com/#/?code=z0ewmNP1) |
 | 6 | 跨界云 | `kuajie` | 立减 20% | [官网注册](https://koolykh88.kuajieaff.com/#/?code=UWUfGLwJ) |
@@ -130,6 +130,7 @@
 | 9 | 灵猫 | `lingmao` | 立减 10% | [官网注册](https://vip02.civetaff.com/#?code=uofCWONx) |
 | 10 | 一翻云 | `1FLYYUN` | 立减 10% | [官网注册](https://wzjc.1flyunaff.cc/#/register?code=JSuuoEmO) |
 
+- 标 ⚠️ 的机场近期有用户反馈问题（见上方名单），购买前请先点进原始反馈看最新留言，建议只买月付。
 - 优惠码一般可以用在月付、季付、半年付，**年付通常不能用**。一切以官网结算页为准。
 - 以上机场都没有免费试用，退款需要提交工单申请，各家规则不同，购买前请看清套餐说明。
 - 每家的套餐价格、用券后价格：[机场优惠码汇总](https://jichanghao.com/jichang-youhuima/)
