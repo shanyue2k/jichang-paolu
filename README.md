@@ -1,6 +1,6 @@
 # 2026 机场跑路名单与替代推荐（持续更新）
 
-> 最近更新：2026-12-10 · 维护：[机场好 jichanghao.com](https://jichanghao.com/)
+> 最近更新：2026-12-13 · 维护：[机场好 jichanghao.com](https://jichanghao.com/)
 >
 > 你的机场突然连不上、官网打不开、客服失联？先看下面的名单，确认是不是已经有人报告过；再看[怎么判断是不是真的跑路](#怎么判断是不是真的跑路)。如果需要换一家，文末有[替代机场推荐](#替代机场推荐)和优惠码。
 >
@@ -23,8 +23,10 @@
 
 | 机场 | 反馈时间 | 用户反馈的情况 | 原始反馈 |
 | --- | --- | --- | --- |
-| 速蜂（swift-bee） | 2026-09 / 12 | 1 位用户反馈 9 月起节点缩减到只剩香港、日本两个，工单半个多月无人处理；11 月 29 日起全部节点不可用，官网先显示维护、之后无法打开 | [#419](https://github.com/limbopro/Paolujichang/issues/419) |
-| Tspeedcat | 2026-11 / 12 | 用户反馈 11 月 24 日前后起订阅无法更新、网站一直显示维护；12 月 5 日多位用户反馈域名已经失效，联系不上机场方 | [#416](https://github.com/limbopro/Paolujichang/issues/416) |
+| 灵龙云 | 2026-11 / 12 | 1 位用户反馈 11 月后就不能用了，12 月起官网登录不了、无法注册新账号，所有节点不可用，联系不上机场方 | [#422](https://github.com/limbopro/Paolujichang/issues/422) |
+| 二猫云 | 2026-12 | 2 位用户反馈刚买年付就无法使用：节点全部超时，官网工单和机器人客服都联系不上；其中 1 位反馈账号随后被封 | [#414](https://github.com/limbopro/Paolujichang/issues/414) |
+| 速蜂（swift-bee） | 2026-09 / 12 | 用户反馈 9 月起节点缩减到只剩香港、日本两个，工单半个多月无人处理；11 月 29 日起全部节点不可用，官网先显示维护、之后无法打开；12 月又有 1 位买了年付的用户反馈两个月就不能用了 | [#419](https://github.com/limbopro/Paolujichang/issues/419) |
+| Tspeedcat | 2026-11 / 12 | 用户反馈 11 月 24 日前后起订阅无法更新、网站一直显示维护；12 月 5 日多位用户反馈域名已经失效，联系不上机场方；12 月 10 日仍有用户反馈无法使用 | [#416](https://github.com/limbopro/Paolujichang/issues/416) |
 | iNetS | 2026-12 | 1 位用户反馈 12 月 5 日中午起面板、节点和镜像站全部无法访问，联系不上机场方；12 月 8 日反馈库维护者表示基本确认跑路 | [#417](https://github.com/limbopro/Paolujichang/issues/417) |
 | 天行DPN | 2026-11 / 12 | 1 位用户反馈 11 月 1 日起已一个多月不能用，官方 Telegram 消失，但网站还能访问和充值 | [#418](https://github.com/limbopro/Paolujichang/issues/418) |
 | FastLink | 2026-04 / 12 | 4 月起有用户反馈订阅失效、节点经常全红、客服两天没人回复；12 月 1–2 日多位用户反馈节点空白、无可用节点，客服多为机器人回复；12 月 3 日和 8 日有用户反馈已恢复，但 12 月 10 日又有用户反馈三四天刷新不到节点，情况仍不稳定 | [#200](https://github.com/limbopro/Paolujichang/issues/200) · [#413](https://github.com/limbopro/Paolujichang/issues/413) |
