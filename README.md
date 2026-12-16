@@ -1,6 +1,6 @@
 # 2026 机场跑路名单与替代推荐（持续更新）
 
-> 最近更新：2026-12-13 · 维护：[机场好 jichanghao.com](https://jichanghao.com/)
+> 最近更新：2026-12-16 · 维护：[机场好 jichanghao.com](https://jichanghao.com/)
 >
 > 你的机场突然连不上、官网打不开、客服失联？先看下面的名单，确认是不是已经有人报告过；再看[怎么判断是不是真的跑路](#怎么判断是不是真的跑路)。如果需要换一家，文末有[替代机场推荐](#替代机场推荐)和优惠码。
 >
@@ -56,7 +56,7 @@
 | 全球通 | 2026-10 | 用户反馈疑似跑路，已无法使用、联系不上 | [#366](https://github.com/limbopro/Paolujichang/issues/366) |
 | 锦云 | 2026-10 | 用户反馈官网能打开但服务不可用，工单不回复 | [#365](https://github.com/limbopro/Paolujichang/issues/365) |
 | Now加速 | 2026-10 | 用户反馈账号被封、一直不给解封 | [#363](https://github.com/limbopro/Paolujichang/issues/363) |
-| 飞鸟云（feiniaoyun） | 2026-10 | 用户反馈节点全部不可用、官网失效，工单半个月没回复 | [#360](https://github.com/limbopro/Paolujichang/issues/360) |
+| 飞鸟云（feiniaoyun） | 2026-10 / 12 | 用户反馈节点全部不可用、官网失效，工单半个月没回复；12 月 11 日又有 1 位用户反馈节点和官网短暂打不开，当天反馈已恢复 | [#360](https://github.com/limbopro/Paolujichang/issues/360) · [#421](https://github.com/limbopro/Paolujichang/issues/421) |
 | 速云梯 | 2026-10 | 用户反馈 9 月起长时间不可用 | [#359](https://github.com/limbopro/Paolujichang/issues/359) |
 | 蜜雪冰城 | 2026-10 | 用户反馈已跑路 | [#358](https://github.com/limbopro/Paolujichang/issues/358) |
 | 咕嘎云 / 奈云 | 2026-10 | 用户反馈线路经常整片不可用 | [#356](https://github.com/limbopro/Paolujichang/issues/356) |
